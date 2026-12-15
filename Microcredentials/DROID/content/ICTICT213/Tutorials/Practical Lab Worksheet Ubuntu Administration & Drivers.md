@@ -3,7 +3,7 @@ isCurrent: true
 needsUpdating: true
 competency: ICTICT213
 ---
-
+> [!important] This tutorial is to be carried out on the HOST machine, not in any Virtual Machine., unless otherwise instructed.
 ### Lab Overview & Summary
 
 In this practical lab, you will perform core operating system administration and hardware integration tasks on **Ubuntu 26.04 LTS**. By working directly in the Linux terminal and the Arduino IDE, you will demonstrate three essential IT support skills:

@@ -101,55 +101,9 @@ Standard `Raspberry Pi OS` images are compiled for ARM processors and will not b
 
 ![[vmRpiResize.gif]]
 
----
 
-## Part 2: Post-Boot CLI Configuration, Optimisation & Review (`ICTICT213` Tasks)
+Continue with [[Raspberry Pi OS Optimisation & CLI Customisation]]
 
-Open the **Terminal** (`Ctrl + Alt + T`) inside `Raspberry Pi Desktop` to complete the remaining command-line tasks:
-
-### 1. Optimise OS Storage & Package Cache (`PC 3.1`)
-
-1. Record your initial disk space usage before cleanup:
-   ```bash
-   df -h /
-   ```
-2. Synchronise the package index, upgrade installed packages, remove orphaned dependencies, and clear cached `.deb` installation files:
-   ```bash
-   sudo apt update && sudo apt full-upgrade -y
-   sudo apt autoremove -y && sudo apt clean
-   ```
-3. Confirm storage has been cleared by running `df -h /` again and comparing available space:
-   ```bash
-   df -h /
-   ```
-
-### 2. Customise CLI Prompt & GUI Appearance via CLI (`PC 2.4`, `3.2`)
-
-1. **Customise the Bash Command Prompt Colour (`PC 3.2`):** Back up `~/.bashrc`, append a custom cyan/green `PS1` prompt colour scheme, and reload your shell:
-   ```bash
-   cp ~/.bashrc ~/.bashrc.bak
-   echo 'export PS1="\[\e[1;36m\]\u@\h\[\e[0m\]:\[\e[1;32m\]\w\[\e[0m\]\$ "' >> ~/.bashrc
-   source ~/.bashrc
-   ```
-2. **Customise the Desktop GUI via CLI (`PC 3.2`):** Change the desktop wallpaper via the command line (`pcmanfm`) using an image from `/usr/share/rpd-wallpaper/`:
-   ```bash
-   ls /usr/share/rpd-wallpaper/
-   pcmanfm --set-wallpaper /usr/share/rpd-wallpaper/road.jpg
-   ```
-
-### 3. Install Application Software via CLI (`PC 2.5`)
-
-Install required development tools directly from the command line:
-```bash
-sudo apt install -y git python3
-```
-*(Verify installation with `git --version` and `python3 --version`.)*
-
-### 4. Assessor Review & Sign-Off (`PC 3.4`)
-
-1. Confirm all required screenshots and terminal outputs are saved and uploaded to your **Git repository** and **Google Classroom** (`bpkifzza`).
-2. **Seek Review (`PC 3.4`):** Call your assessor over to inspect your running `Raspberry Pi Desktop` virtual machine, demonstrate your CLI customisations and guest driver functionality, and confirm all actions are complete.
-3. Shut down `Raspberry Pi Desktop` cleanly before closing `virt-manager` (`sudo shutdown -h now`).
 
 ---
 

@@ -6,7 +6,7 @@ competency: ICTICT213
 
 # How to Install Raspberry Pi Imager on `Ubuntu` (`ICTICT213`)
 
-This guide covers installing **Raspberry Pi Imager** via the Command Line Interface (`PC 2.4`, `2.5`) on an `Ubuntu` host workstation prior to flashing your microSD card in [[RaspberryPiOS Imaging and First Boot Common]].
+This guide covers installing **Raspberry Pi Imager** via the Command Line Interface (`PC 2.4`, `2.5`) on an `Ubuntu` host workstation prior to flashing your microSD card in [[Raspberry Pi OS Installation on RPi]].
 
 > [!note] Why APT/AppImage instead of Snap? While `rpi-imager` is available as a Snap package, Snap's strict confinement sandbox frequently blocks raw block-device access (`/dev/sdX` or `/dev/mmcblk0`) or fails to read external `.img` files stored outside your home directory. Installing via **APT** or the official **AppImage** avoids sandbox permission errors.
 
@@ -26,4 +26,4 @@ Use this method if your `Ubuntu` release carries an older version of `rpi-imager
 
 > [!example] 📸 Screenshot U2: Polkit Authentication Prompt _Capture the Ubuntu desktop authentication dialogue (`Authentication Required` via `polkit`) that appears when clicking Write to grant block-device write access._
 
-_Verification:_ Raspberry Pi Imager opens cleanly on your desktop, and your SD card appears under **Choose Storage** (typically listed as `/dev/mmcblk0` or `/dev/sdX`). Return to **Step 2** of [[RaspberryPiOS Imaging and First Boot Common]].
+_Verification:_ Raspberry Pi Imager opens cleanly on your desktop, and your SD card appears under **Choose Storage** (typically listed as `/dev/mmcblk0` or `/dev/sdX`). Return to **Step 2** of [[Raspberry Pi OS Installation on RPi]].

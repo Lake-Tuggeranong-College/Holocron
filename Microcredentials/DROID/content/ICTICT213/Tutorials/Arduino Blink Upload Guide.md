@@ -4,9 +4,9 @@ needsUpdating: true
 competency:
   - ICTICT213
 ---
-
-
-# Arduino Setup & Blink Upload Guide (Ubuntu 26.04 LTS)
+>[!note] This guide is designed for Ubuntu 26.04 and Raspberry Pi OS
+>This is designed to run on the host machine, not in a Virtual Machine.
+# Arduino Setup & Blink Upload Guide
 
 ### Overview & Summary
 

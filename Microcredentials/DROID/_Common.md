@@ -21,13 +21,13 @@ Docker? or VM?
 
 ### Robotics
 
-[[Installing Raspberry Pi OS in a Virtual Machine (KVM) on Ubuntu]]
+[[Raspberry Pi OS Installation in a Virtual Machine (KVM) on Ubuntu]]
 
 ### Digital Technologies
 
 | Line 5                                          | All other lines                                             |
 | ----------------------------------------------- | ----------------------------------------------------------- |
-| [[RaspberryPiOS Imaging and First Boot Common]] | [[Installing Pop!_OS in a Virtual Machine (KVM) on Ubuntu]] |
+| [[Raspberry Pi OS Installation on RPi]] | [[Pop!_OS Installation in a Virtual Machine (KVM) on Ubuntu]] |
 
 ### Certificate III 
 

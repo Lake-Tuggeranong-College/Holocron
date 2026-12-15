@@ -6,7 +6,7 @@ competency: ICTICT213
 
 # How to Install Raspberry Pi Imager on `macOS` (`ICTICT213`)
 
-This guide covers installing **Raspberry Pi Imager** and granting the required `macOS` block-device permissions (`PC 2.4`, `2.5`) prior to flashing your microSD card in [[RaspberryPiOS Imaging and First Boot Common]]
+This guide covers installing **Raspberry Pi Imager** and granting the required `macOS` block-device permissions (`PC 2.4`, `2.5`) prior to flashing your microSD card in [[Raspberry Pi OS Installation on RPi]]
 
 ## Step 1: Install the Application
 
@@ -30,4 +30,4 @@ This guide covers installing **Raspberry Pi Imager** and granting the required `
 
 > [!example] 📸 Screenshot M2: macOS Helper Authorisation Dialogue _Capture the macOS authentication / Full Disk Access prompt requesting permission to write to the removable SD card._
 
-_Verification:_ Raspberry Pi Imager opens and lists your inserted microSD card under **Choose Storage** without permission errors. Return to **Step 2** of [[RaspberryPiOS Imaging and First Boot Common]]
+_Verification:_ Raspberry Pi Imager opens and lists your inserted microSD card under **Choose Storage** without permission errors. Return to **Step 2** of [[Raspberry Pi OS Installation on RPi]]

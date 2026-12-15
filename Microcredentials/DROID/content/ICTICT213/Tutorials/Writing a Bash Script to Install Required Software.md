@@ -103,7 +103,7 @@ Save (`Ctrl + O`, `Enter`), exit (`Ctrl + X`), make it executable (`chmod +x gre
 If you have done this correctly your output should look like this (spell your name correctly when you do this)
 ![[bashPart3Step1.png]]
 
-## Part 4.1: Building the Software Installer Script (`PC 2.5, 2.6')
+## Part 4.1: Building the Software Installer Script (`PC 2.5, 2.6`)
 
 Now it's time for the main project. You are going to write a script that updates a Linux system and installs the tools needed for your subject
 

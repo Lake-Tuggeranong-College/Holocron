@@ -45,23 +45,23 @@ Your palette uses a warm, monochromatic brown spectrum paired with high-contrast
 
 ### Background & Brand Browns (Darkest to Lightest)
 
-| Swatch Role | Hex Code | RGB (IT Specs) | Suggested UI / Print Application |
-| :--- | :--- | :--- | :--- |
-| **Espresso Dark** | `#34150B` | `rgb(52, 21, 11)` | Primary dark backgrounds, footers, wordmark text |
-| **Roasted Bean** | `#3B1B0E` | `rgb(59, 27, 14)` | Secondary dark containers, navigation bars |
-| **Mahogany** | `#4F2E1F` | `rgb(79, 46, 31)` | Cards, borders on dark mode, shadow accents |
-| **Chestnut** | `#6F4424` | `rgb(111, 68, 36)` | Mid-tone surfaces, secondary buttons, icons |
-| **Amber Bronze** | `#AE6F3C` | `rgb(174, 111, 60)` | Primary interactive elements, active states |
-| **Warm Ochre** | `#D18F4F` | `rgb(209, 143, 79)` | Highlights, hover states, badges |
-| **Golden Tan** | `#DC955F` | `rgb(220, 149, 95)` | Subtle accents, borders, light highlights |
+| Swatch Role       | Hex Code  | RGB (IT Specs)      | Suggested UI / Print Application                 |
+| :---------------- | :-------- | :------------------ | :----------------------------------------------- |
+| **Espresso Dark** | `#34150B` | `rgb(52, 21, 11)`   | Primary dark backgrounds, footers, wordmark text |
+| **Roasted Bean**  | `#3B1B0E` | `rgb(59, 27, 14)`   | Secondary dark containers, navigation bars       |
+| **Mahogany**      | `#4F2E1F` | `rgb(79, 46, 31)`   | Cards, borders on dark mode, shadow accents      |
+| **Chestnut**      | `#6F4424` | `rgb(111, 68, 36)`  | Mid-tone surfaces, secondary buttons, icons      |
+| **Amber Bronze**  | `#AE6F3C` | `rgb(174, 111, 60)` | Primary interactive elements, active states      |
+| **Warm Ochre**    | `#D18F4F` | `rgb(209, 143, 79)` | Highlights, hover states, badges                 |
+| **Golden Tan**    | `#DC955F` | `rgb(220, 149, 95)` | Subtle accents, borders, light highlights        |
 
 ### Typography & Surface Colours
 
-| Colour Name | Hex Code | Usage Rule |
-| :--- | :--- | :--- |
-| **Pure Black** | `#000000` | Body text on white or uncolored documents |
-| **Soft Cream** | `#F5EFD6` | Primary text when placed over dark browns (`#34150B` – `#6F4424`) |
-| **Pure White / Off-White** | `#FFFFFF` / `#F4F5F6` | Standard document background and logo canvas |
+| Colour Name                | Hex Code              | Usage Rule                                                        |
+| :------------------------- | :-------------------- | :---------------------------------------------------------------- |
+| **Pure Black**             | `#000000`             | Body text on white or uncolored documents                         |
+| **Soft Cream**             | `#F5EFD6`             | Primary text when placed over dark browns (`#34150B` – `#6F4424`) |
+| **Pure White / Off-White** | `#FFFFFF` / `#F4F5F6` | Standard document background and logo canvas                      |
 
 > [!tip] Accessibility Check (WCAG Contrast)
 > `#F5EFD6` on `#34150B` yields a contrast ratio of **14.2:1** (AAA compliant). Avoid putting `#F5EFD6` text on the lightest tans (`#D18F4F` or `#DC955F`), as contrast drops below readable limits.

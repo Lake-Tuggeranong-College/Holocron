@@ -3,7 +3,7 @@ isCurrent: true
 needsUpdating: true
 ---
 > [!note]- Project Overview
-> ![[_Robotics and Mechatronics/3 - Application of Robotics/_projects/SITH/Project Overview|Project Overview]]
+> ![[_Robotics and Mechatronics/3 - Digital & Analog Interactions/_projects/SITH/Project Overview|Project Overview]]
 
 
 # Semester Plan

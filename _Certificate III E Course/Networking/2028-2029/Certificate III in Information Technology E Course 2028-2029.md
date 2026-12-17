@@ -1,6 +1,7 @@
 ---
-isCurrent: true
-needsUpdating: false
+isCurrent: false
+needsUpdating: true
+publish: false
 ---
 Want to Study and earn competencies towards the Certificate III in Information Technology? [[Why Study the Certificate III in Information Technology Course|See this page]].
 

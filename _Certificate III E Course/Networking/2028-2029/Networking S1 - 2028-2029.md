@@ -1,14 +1,15 @@
 ---
 isCurrent: false
 needsUpdating: true
+publish: false
 ---
 # Overview
 
-The focus of this semester is to learn and develop the architecture and infrastructure required for the remainder of the projects in subsequent projects.
+~~The focus of this semester is to learn and develop the architecture and infrastructure required for the remainder of the projects in subsequent projects.~~
 
-This includes learning about Virtualisation and Docker Containers, and how they benefit application development.
+~~This includes learning about Virtualisation and Docker Containers, and how they benefit application development.~~
 
-You will also be producing a report on the configuration and implementation of the server environment. Included in this report will be a timesheet detailing the process to your client as an invoice for your work.
+~~You will also be producing a report on the configuration and implementation of the server environment. Included in this report will be a timesheet detailing the process to your client as an invoice for your work.~~
 
 # Schedule
 

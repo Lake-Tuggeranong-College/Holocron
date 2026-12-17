@@ -11,26 +11,26 @@ See [[Course|Course]] for details on the course
  
 # Semester 1 - Infrastructure
 
-[[Website Development Semester 1 - 2027-2028|Click here for details on the Project.]]
+[[Website Development S1 - 2027-2028|Click here for details on the Project.]]
 
-![[Website Development Semester 1 - 2027-2028#Overview|Semester 1]]
+![[Website Development S1 - 2027-2028#Overview|Semester 1]]
 
-![[Website Development Semester 1 - 2027-2028#DROID Microcredential Competencies]]
+![[Website Development S1 - 2027-2028#DROID Microcredential Competencies]]
 
-![[Website Development Semester 1 - 2027-2028#ARCHIVIST.1 Competencies]]
+![[Website Development S1 - 2027-2028#ARCHIVIST.1 Competencies]]
 
-![[Website Development Semester 1 - 2027-2028#ARCHIVIST.2 Competencies]]
+![[Website Development S1 - 2027-2028#ARCHIVIST.2 Competencies]]
 
 # Semester 2 - Shopfront Website
 
 
-[[Website Development Semester 2 - 2027-2028|Click here for details on the Project.]]
+[[Website Development S2 - 2027-2028|Click here for details on the Project.]]
 
-![[Website Development Semester 2 - 2027-2028#Overview]]
+![[Website Development S2 - 2027-2028#Overview]]
 
-![[Website Development Semester 2 - 2027-2028#Task 2.1 Competencies]]
-![[Website Development Semester 2 - 2027-2028#Task 2.2 Competencies]]
-![[Website Development Semester 2 - 2027-2028#Task 2.3 Competencies]]
+![[Website Development S2 - 2027-2028#Task 2.1 Competencies]]
+![[Website Development S2 - 2027-2028#Task 2.2 Competencies]]
+![[Website Development S2 - 2027-2028#Task 2.3 Competencies]]
 
 
 > [!important]- ICT20120 Certificate II in Applied Digital Technologies EXIT POINT
@@ -49,15 +49,15 @@ See [[Course|Course]] for details on the course
 
 # Semester 3 - Group Practical Project
 
-[[Website Development Semester 3 - 2027-2028|Click here for details on the Project.]]
+[[Website Development S3 - 2027-2028|Click here for details on the Project.]]
 
-![[Website Development Semester 3 - 2027-2028#Overview]]
+![[Website Development S3 - 2027-2028#Overview]]
 
-![[Website Development Semester 3 - 2027-2028#Task 3.1 Competencies]]
+![[Website Development S3 - 2027-2028#Task 3.1 Competencies]]
 
-![[Website Development Semester 3 - 2027-2028#Task 3.2 Competencies]]
+![[Website Development S3 - 2027-2028#Task 3.2 Competencies]]
 
-![[Website Development Semester 3 - 2027-2028#Task 3.3 Competencies]]
+![[Website Development S3 - 2027-2028#Task 3.3 Competencies]]
 
 
 # Semester 4
@@ -65,10 +65,10 @@ See [[Course|Course]] for details on the course
 > [!info] These competencies are only required when completing **ICT30120 Certificate II in Information Technology**. 
 > DO NOT complete if you are completing the Certificate II in Applied Digital Technologies.
 
-[[Website Development Semester 4 - 2027-2028|Click here for details on the Project.]]
+[[Website Development S4 - 2027-2028|Click here for details on the Project.]]
 
-![[Website Development Semester 4 - 2027-2028#Overview]]
-![[Website Development Semester 4 - 2027-2028#Task 4.1 Competencies]]
+![[Website Development S4 - 2027-2028#Overview]]
+![[Website Development S4 - 2027-2028#Task 4.1 Competencies]]
 
 
 

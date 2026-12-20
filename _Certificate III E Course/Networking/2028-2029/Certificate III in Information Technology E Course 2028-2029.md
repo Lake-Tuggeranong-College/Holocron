@@ -37,7 +37,7 @@ See [[Course|Course]] for details on the course
 ![[Networking S2 - 2028-2029#Task 2.1 Competencies]]
 ![[Networking S2 - 2028-2029#Task 2.2 Competencies]]
 ![[Networking S2 - 2028-2029#Task 2.3 Competencies]]
-7
+
 
 
 > [!important]- ICT20120 Certificate II in Applied Digital Technologies EXIT POINT
